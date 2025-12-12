@@ -1,0 +1,6 @@
+@TestCsharpSoal2AryaSegara_HostAddress = http://localhost:5028
+
+GET {{TestCsharpSoal2AryaSegara_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
